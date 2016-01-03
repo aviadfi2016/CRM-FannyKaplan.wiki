@@ -1,10 +1,13 @@
-## prototype
+# Prototype
 
 The following pictures shown the prototype of the site,
 Contains the Home, transitions between web pages, links and references to the homepage of the Community Center and Facebook Page
 
-# Home Page
+## Home Page
 <a href="http://tinypic.com?ref=xqf5vm" target="_blank"><img src="http://i68.tinypic.com/xqf5vm.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
-# Adult Register
+## Adult Register
 <a href="http://tinypic.com?ref=2mmso5v" target="_blank"><img src="http://i63.tinypic.com/2mmso5v.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+## About Page
+<a href="http://tinypic.com?ref=5f3m86" target="_blank"><img src="http://i67.tinypic.com/5f3m86.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
