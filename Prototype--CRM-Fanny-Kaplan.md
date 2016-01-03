@@ -1,3 +1,9 @@
+## prototype
+
+The following pictures shown the prototype of the site,
+Contains the Home, transitions between web pages, links and references to the homepage of the Community Center and Facebook Page
+
+
 <a href="http://tinypic.com?ref=xqf5vm" target="_blank"><img src="http://i68.tinypic.com/xqf5vm.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
