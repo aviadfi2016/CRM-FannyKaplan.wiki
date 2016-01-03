@@ -1,4 +1,6 @@
-Welcome to the CRM-FannyKaplan wiki!
+Welcome to the CRM-FannyKaplan wiki!   
+
+<a href="http://tinypic.com?ref=vx14dx" target="_blank"><img src="http://i65.tinypic.com/vx14dx.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 Summary:
 
