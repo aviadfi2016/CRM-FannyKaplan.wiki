@@ -1,1 +1,1 @@
-[IMG]http://i68.tinypic.com/xqf5vm.jpg[/IMG]
+<a href="http://tinypic.com?ref=xqf5vm" target="_blank"><img src="http://i68.tinypic.com/xqf5vm.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
