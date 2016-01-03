@@ -1,1 +1,1 @@
-http://i68.tinypic.com/xqf5vm.jpg
+[IMG]http://i68.tinypic.com/xqf5vm.jpg[/IMG]
