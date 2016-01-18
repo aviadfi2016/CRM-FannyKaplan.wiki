@@ -9,6 +9,11 @@ Contains the Home, transitions between web pages, links and references to the ho
 ## Adult Register
 <a href="http://tinypic.com?ref=2mmso5v" target="_blank"><img src="http://i63.tinypic.com/2mmso5v.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
+## Child Register
+<a href="http://tinypic.com?ref=262kuoz" target="_blank"><img src="http://i63.tinypic.com/262kuoz.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
+
 ## About Page
 <a href="http://tinypic.com?ref=5f3m86" target="_blank"><img src="http://i67.tinypic.com/5f3m86.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
